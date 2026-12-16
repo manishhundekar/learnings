@@ -1,0 +1,10 @@
+{
+  "users": [
+    { "username": "tutor", "password": "tutor@123", "role": "tutor", "name": "Quest Master", "avatar": "🧙" },
+    { "username": "aarav", "password": "java@123", "role": "student", "name": "Aarav", "avatar": "🦊" },
+    { "username": "diya", "password": "java@123", "role": "student", "name": "Diya", "avatar": "🦄" },
+    { "username": "kabir", "password": "java@123", "role": "student", "name": "Kabir", "avatar": "🐯" },
+    { "username": "meera", "password": "java@123", "role": "student", "name": "Meera", "avatar": "🐼" },
+    { "username": "rohan", "password": "java@123", "role": "student", "name": "Rohan", "avatar": "🐉" }
+  ]
+}

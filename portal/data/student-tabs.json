@@ -1,0 +1,14 @@
+{
+  "_help": "true = students see the tab, false = hidden. Override per topic under topics by topic number, e.g. \"9\": { \"lab\": false }. The tutor always sees every tab. Saved changes apply on page refresh.",
+  "tabs": {
+    "slides": true,
+    "learn": true,
+    "examples": true,
+    "hood": true,
+    "cafe": true,
+    "lab": true,
+    "interview": true,
+    "quiz": true
+  },
+  "topics": {}
+}
